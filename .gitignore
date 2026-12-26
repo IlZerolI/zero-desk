@@ -1,0 +1,42 @@
+# dependencies
+node_modules/
+.pnp/
+.pnp.js
+
+# build output
+dist/
+release/
+out/
+*.tsbuildinfo
+
+# environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+secrets.json
+credentials.json
+
+# local data and config
+*.db
+*.sqlite
+*.sqlite3
+*.log
+npm-debug.log*
+zero-desk.config.json
+*.local
+
+# editor and OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.tmp
+*.bak
+coverage/

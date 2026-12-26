@@ -1,0 +1,44 @@
+{
+  "name": "zero-desk",
+  "productName": "ZERO DESK",
+  "version": "1.2.0",
+  "description": "Native developer command center for Windows",
+  "main": "electron/main.cjs",
+  "author": "Zero",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "start": "npm run build && electron .",
+    "electron": "electron .",
+    "postinstall": "node node_modules/electron/install.js",
+    "package": "npm run build && electron-builder --win --dir"
+  },
+  "dependencies": {
+    "systeminformation": "^5.23.5"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.3"
+  },
+  "overrides": {
+    "tar": "^8.2.1"
+  },
+  "build": {
+    "appId": "com.zero.zerodesk",
+    "productName": "ZERO DESK",
+    "directories": {
+      "output": "release"
+    },
+        "files": ["dist/**/*", "electron/**/*", "assets/icon.png", "package.json"],
+    "win": { "target": "dir", "icon": "assets/icon.png" }
+  }
+}
