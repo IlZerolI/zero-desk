@@ -4,21 +4,21 @@ A native Windows desktop developer command center. Cyberpunk engineering-worksta
 
 ## Modules
 
-- **Overview** — answers "what needs me now": at-a-glance cards, vitals with a live performance trend, an attention list (dirty trees, stale branches, branches behind upstream, exposed ports, AI servers offline, scan errors), development ports with copy / open / kill actions, recent activity, dirty projects and recently opened folders.
-- **System Monitor** — real CPU, RAM, GPU (nvidia-smi or Windows counters), disk, network, uptime, processes and history graphs. Unsupported sensors show `—`, never a fake zero.
-- **Project Launcher** — scans configured folders and detects Git (branch, tracking, ahead/behind, changes, last commit, local branches), package scripts and known stack commands. Each project has a deep-dive view: Git status, branches, 15 recent commits, changed and untracked files with a side-by-side diff viewer, and action buttons (editor, folder, terminal, scripts). Scanning and Git inspection never modify repositories.
-- **Services & Ports** — listening TCP ports with process names, bound address, "all interfaces" warnings, copy URL, open in browser, and kill the port owner after confirmation. Also reports the installed toolchain.
-- **AI Providers** — Ollama, LM Studio, custom OpenAI-compatible endpoints, cloud API keys (presence only; key values are never shown or stored).
-- **Activity** — every action ZERO DESK ran (project launches, dev commands, git runs, port kills, copies, URL opens) with its result, output viewer and filters. The latest 100 entries are kept locally.
-- **Settings** — project directories, default editor, default terminal (cmd, PowerShell, Windows Terminal), telemetry interval, theme, AI endpoints.
-- **Command palette** — `Ctrl+K` runs real actions: open folder / terminal / editor, copy path or URL, git status / diff / log, launch project scripts, kill a port owner, switch theme, rescan. Every state-changing or destructive action asks for confirmation first.
+- **Overview**  -  answers "what needs me now": at-a-glance cards, vitals with a live performance trend, an attention list (dirty trees, stale branches, branches behind upstream, exposed ports, AI servers offline, scan errors), development ports with copy / open / kill actions, recent activity, dirty projects and recently opened folders.
+- **System Monitor**  -  real CPU, RAM, GPU (nvidia-smi or Windows counters), disk, network, uptime, processes and history graphs. Unsupported sensors show ` - `, never a fake zero.
+- **Project Launcher**  -  scans configured folders and detects Git (branch, tracking, ahead/behind, changes, last commit, local branches), package scripts and known stack commands. Each project has a deep-dive view: Git status, branches, 15 recent commits, changed and untracked files with a side-by-side diff viewer, and action buttons (editor, folder, terminal, scripts). Scanning and Git inspection never modify repositories.
+- **Services & Ports**  -  listening TCP ports with process names, bound address, "all interfaces" warnings, copy URL, open in browser, and kill the port owner after confirmation. Also reports the installed toolchain.
+- **AI Providers**  -  Ollama, LM Studio, custom OpenAI-compatible endpoints, cloud API keys (presence only; key values are never shown or stored).
+- **Activity**  -  every action ZERO DESK ran (project launches, dev commands, git runs, port kills, copies, URL opens) with its result, output viewer and filters. The latest 100 entries are kept locally.
+- **Settings**  -  project directories, default editor, default terminal (cmd, PowerShell, Windows Terminal), telemetry interval, theme, AI endpoints.
+- **Command palette**  -  `Ctrl+K` runs real actions: open folder / terminal / editor, copy path or URL, git status / diff / log, launch project scripts, kill a port owner, switch theme, rescan. Every state-changing or destructive action asks for confirmation first.
 
 ## Shortcuts
 
-- `Ctrl+K` — open or close the command palette
-- `Ctrl+1` … `Ctrl+7` — switch views
-- `Esc` — close the top dialog
-- `F12` — toggle developer tools
+- `Ctrl+K`  -  open or close the command palette
+- `Ctrl+1` … `Ctrl+7`  -  switch views
+- `Esc`  -  close the top dialog
+- `F12`  -  toggle developer tools
 
 ## Run
 
